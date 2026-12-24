@@ -1,95 +1,176 @@
 <div align="center">
 
-<img width="72" height="72" alt="Aura File Transfer Manager 4 Icon" src="https://github.com/user-attachments/assets/95b2e590-e0a7-4b0c-b7a7-11e3a5b393b3" />
+<img width="80" height="80" alt="Aura File Transfer Manager" src="https://github.com/user-attachments/assets/95b2e590-e0a7-4b0c-b7a7-11e3a5b393b3" />
 
 # Aura File Transfer Manager
 
-**Move your files faster, safer, and with complete peace of mind.**
+### **Move every file faster. Know every file arrived intact.**
 
-A modern, easy-to-use replacement for the default Windows file copier — built for anyone who moves large videos, photos, backups, or everyday folders and wants every transfer to finish quickly and arrive intact.
+<p>
+  A modern, effortless replacement for the default Windows file copier — built for huge videos, photo archives, backups, and everyday transfers.
+</p>
 
-[![Downloads](https://img.shields.io/github/downloads/Nothing-Just-a-Code/Aura-File-Transfer-Manager/total?style=for-the-badge&color=6E2BF5)](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases)
-[![Release](https://img.shields.io/github/v/release/Nothing-Just-a-Code/Aura-File-Transfer-Manager?include_prereleases&style=for-the-badge&color=3B82F6)](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases)
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0F172A?style=for-the-badge&logo=windows)](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager)
+[![Downloads](https://img.shields.io/github/downloads/Nothing-Just-a-Code/Aura-File-Transfer-Manager/total?style=for-the-badge&color=6E2BF5&labelColor=111827)](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases)
+[![Release](https://img.shields.io/github/v/release/Nothing-Just-a-Code/Aura-File-Transfer-Manager?include_prereleases&style=for-the-badge&color=3B82F6&labelColor=111827)](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases)
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-10B981?style=for-the-badge&labelColor=111827&logo=windows)](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%26%20Local-F59E0B?style=for-the-badge&labelColor=111827)](#privacy-first)
 
 <br />
 
+<a href="https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases">
+  <img src="https://img.shields.io/badge/Download%20Latest%20Release-6E2BF5?style=for-the-badge&logo=github&logoColor=white" height="36" alt="Download Latest Release" />
+</a>
+
+<br /><br />
+
 <img width="4000" height="2180" alt="Aura File Transfer Manager Banner" src="https://github.com/user-attachments/assets/246afcad-009e-436d-91a1-a78adbbbc771" />
+
+<br />
+
+**[Compare](#how-aura-compares)** &nbsp;·&nbsp; **[Features](#built-for-speed-safety--simplicity)** &nbsp;·&nbsp; **[Everyday Workflow](#fits-right-into-windows)** &nbsp;·&nbsp; **[Requirements](#system-requirements)** &nbsp;·&nbsp; **[Privacy](#privacy-first)**
 
 </div>
 
 ---
 
-## Why Switch from Default Windows Copy?
+## How Aura Compares
 
-The built-in Windows copier gets the job done for small files — until something goes wrong. A single locked file stops everything, disconnecting a drive forces you to start over from 0%, and there is no way to be sure your copied files arrived without silent corruption.
+Most people only think about replacing the Windows copier *after* a huge transfer crashes, stalls, or silently corrupts a file. Here is how Aura stacks up against both the built-in copier and other transfer apps:
 
-| Feature | Default Windows Copy | Aura File Transfer Manager |
-| :--- | :---: | :---: |
-| Pause and resume anytime (even after a restart) | Very limited | **Yes — picks up right where it stopped** |
-| Checks that copied files aren't corrupted | No | **Yes — automatic integrity checks** |
-| Automatically removes damaged copies | No | **Yes — self-healing protection** |
-| Skips files you already have (even with different names) | No | **Yes — smart duplicate skipping** |
-| Queue multiple separate transfers back-to-back | No | **Yes — with easy reordering** |
-| Limit transfer speed so your PC stays smooth | No | **Yes — custom limit & Eco Mode** |
-| Built-in duplicate file finder (safe Recycle Bin cleanup) | No | **Yes** |
-| Check free space before starting | Sometimes | **Yes — warns up front** |
-| Auto-retry if a USB or network drive briefly disconnects | No | **Yes** |
-| Actions when finished (Eject USB, Sleep, Shut Down) | No | **Yes** |
-| Transfer history with CSV & JSON reports | No | **Yes** |
+| Capability | Windows Default | Other Transfer Apps | **Aura File Transfer Manager** |
+| :--- | :---: | :---: | :---: |
+| **Direct-to-drive transfers** *(no memory bloat)* | ❌ | ⚠️ Rare / Paid | ✅ **Built-in & Free** |
+| **Modern ultra-fast security checking** *(BLAKE3)* | ❌ | ❌ Older slow checks | ✅ **Default on every PC** |
+| **Reads & writes simultaneously** *(faster flow)* | ❌ | ⚠️ Basic | ✅ **Continuous dual-buffer** |
+| **Auto-removes damaged copies** *(self-healing)* | ❌ | ⚠️ Usually flags only | ✅ **Instant cleanup** |
+| **Skips exact duplicates by content** *(even renamed)* | ❌ | ❌ Name/size only | ✅ **Atlas Smart Skip** |
+| **Built-in Duplicate File Finder** *(Recycle Bin safe)* | ❌ | ❌ | ✅ **Included** |
+| **True mid-file resume** *(after unplug or restart)* | ❌ | ⚠️ Often restarts file | ✅ **Continues exact position** |
+| **Pre-checks free disk space before starting** | ⚠️ Sometimes | ⚠️ Limited | ✅ **Up-front warning** |
+| **Auto-retry shaky USB & network drives** | ❌ | ⚠️ Basic | ✅ **Smart automatic retry** |
+| **Speed Limit & one-click Eco Mode** | ❌ | ⚠️ Paid / Missing | ✅ **Built-in** |
+| **Queue multiple separate jobs with reordering** | ❌ | ⚠️ Limited | ✅ **Full job queue** |
+| **One-click Drive Strip with free-space bars** | ❌ | ❌ | ✅ **Built-in** |
+| **Saved presets for recurring backups** | ❌ | ❌ | ✅ **One-click presets** |
+| **Verify backup folders months later** | ❌ | ⚠️ Limited formats | ✅ **Standalone Verify tab** |
+| **Right-click Copy, Move & Paste** *(no admin)* | ✅ Basic | ⚠️ Partial | ✅ **Smart Copy / Cut detection** |
+| **Safe Eject USB, Sleep & Shut Down when done** | ❌ | ⚠️ Partial | ✅ **All included** |
+| **Modern Light & Dark interface + live speed chart** | ⚠️ Basic | ⚠️ Dated look | ✅ **Clean, modern & smooth** |
+| **Detailed CSV & JSON transfer reports** | ❌ | ⚠️ Limited | ✅ **One-click export** |
+
+> [!TIP]
+> **Switching is effortless.** Turn on **Copy / Move / Paste with Aura 4** in Settings once — zero admin password required — and Aura works right alongside Windows Explorer whenever you need it.
 
 ---
 
-## Everything Aura Can Do for You
+## Built for Speed, Safety & Simplicity
 
-### ⚡ Faster, Smoother Transfers
-- **Writes straight to your drive** — Choose **Normal**, **Turbo**, or **Direct I/O** mode. Direct I/O sends data straight to your storage drive without filling up your computer's memory, keeping big copies fast and your PC responsive. *(If a drive or network folder doesn't support it, Aura switches automatically so your copy never fails.)*
-- **Reads and writes at the same time** — Moves data in a smooth continuous flow so both your source and destination drives work efficiently together.
-- **Transfers multiple files at once** — Moves up to 10 files at the same time on fast SSDs, while automatically slowing down on older hard drives and USB sticks so they don't choke or freeze your PC.
-- **Instant moves on the same drive** — Moving a folder within the same drive finishes instantly without wasting time rewriting data. *(On supported modern Windows drives, duplicates can also finish almost instantly.)*
-- **Speed Limit & Eco Mode** — Copying a huge backup while gaming, editing, or watching a movie? Set a speed cap or flip on **Eco Mode** (calm 25 MB/s limit) to keep everything else buttery smooth. Turn Eco Mode off and your previous speed limit comes right back.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🛡️ Know Every File Arrived Safely
-- **Automatic corruption checks** — Aura checks your files as they copy so you know nothing was damaged along the way:
-  - **BLAKE3 *(Recommended Default)*** — Fast *and* ultra-secure. Great for almost every drive and transfer.
-  - **xxHash3** — Even lighter and faster for simple everyday checks *(Aura gently explains the security difference whenever you pick it)*.
-  - **SHA-256** — Included for checking downloads or working with standard `.sha256` checksum files.
-- **Choose how deeply to check**
-  - **On the Fly *(Default)*** — Verifies files while copying with no extra waiting time.
-  - **Read-Back** — Re-reads every copied file straight back from the destination drive to be 100% certain the bits landed safely. Perfect for important backups, memory cards, and older USB drives.
-  - **Off** — Skips checking when you only care about raw speed.
-- **Self-healing protection** — If a file ever fails verification, Aura removes the damaged copy automatically so you are never stuck with a silently broken file — and when moving files, it **never deletes your original** until the new copy is safely verified.
-- **Standalone Verify & Checksums tool** — Not copying right now? Check any single downloaded file's fingerprint, create a safety checklist for an entire backup folder, or drag-and-drop a saved checklist straight onto Aura to spot corrupted or missing files months later.
+### ⚡ Speed Without Freezing Your PC
+- **Direct I/O Mode** — Sends files straight to your drive instead of clogging up your computer's memory, keeping big copies fast and everything else responsive.
+- **Reads & Writes Together** — Transfers data in a smooth continuous stream so your drives stay busy and finish sooner.
+- **Smart Multi-File Transfers** — Moves up to **10 files at once** on fast SSDs and gently slows down on older hard drives or USB sticks so they never bog down.
+- **Instant Same-Drive Moves** — Moving files inside the same drive happens instantly without rewriting data.
+- **Eco Mode & Speed Limit** — Gaming, editing, or streaming during a big copy? Flip on **Eco Mode** (25 MB/s) or choose your own speed cap — turn it off and your old limit comes right back.
 
-### 🧠 Smart Duplicate Skipping & Easy Conflict Choices
-- **Atlas Smart Skip** — Remembers files Aura has already verified and skips copying exact duplicates that already exist inside your destination folder — **even if they have a different name** — saving you time and storage space.
-- **Skip unchanged files** — Quickly skips files that already exist with the same size and modified date when you're updating a backup folder.
-- **Clear conflict decisions** — When a file with the same name is already there, Aura shows both files side by side (size, date, and location) so you can choose to **Overwrite**, keep **If Newer**, **Rename** (keep both), **Skip**, or **Cancel** — with a handy **Apply to all** switch so you only have to answer once.
-- **Built-in Duplicate Finder** — Scan any folder to find identical files wasting space (even if they were renamed), see which copy to keep, and safely send extras to the **Windows Recycle Bin**.
+</td>
+<td width="50%" valign="top">
 
-### 🔒 Built to Handle Real-World Mistakes
-- **Checks free space first** — Warns you *before* starting if the destination drive doesn't have enough room, instead of failing halfway through.
-- **True pause and resume** — Pause any transfer whenever you want (your speed, timer, and time remaining pause cleanly with it) and pick up later — even after closing the app or restarting your PC. Huge interrupted files resume from where they stopped instead of starting over from zero.
-- **Auto-retry for shaky drives** — If a USB drive, external hard drive, or shared folder briefly hiccups or is temporarily busy, Aura automatically retries instead of giving up right away.
-- **Skip junk automatically** — Built-in exclude filters keep temporary clutter out of your backups (easy to customize in Settings).
-- **Handles tricky Windows paths safely** — Works smoothly with very long folder paths, read-only files, original dates and file attributes, and prevents endless folder loops.
-- **No leftover clutter** — Automatically clears temporary files it no longer needs when you close the app, keeping your drives tidy while safely keeping anything needed to resume unfinished transfers.
+### 🛡️ Every Byte Checked & Protected
+- **Choose Your Check Level**
+  - **On the Fly *(Default)*** — Verifies files as they copy with zero extra wait time.
+  - **Read-Back** — Re-reads copied files straight back from the destination drive for maximum peace of mind on important backups and older USB sticks.
+  - **Off** — Skips checking when raw speed is all you want.
+- **Fast & Secure Checking**
+  - **BLAKE3 *(Default)*** — Fast *and* rock-solid security for everyday transfers.
+  - **xxHash3** — Ultra-light option for simple corruption checks *(with a clear warning explaining the difference)*.
+  - **SHA-256** — Handy when verifying standard downloads or `.sha256` files.
+- **Self-Healing Safety** — Any file that fails verification is removed automatically so you're never left with a silently broken copy. When moving files, your **original is never deleted** until the copy is safely verified.
 
-### 🖥️ Fits Naturally into Windows
-- **Right-click Copy, Move & Paste** — Enable right-click integration in one toggle (no administrator prompt needed) to see **Copy with Aura 4**, **Move with Aura 4**, and **Paste with Aura 4** on files, folders, inside folders, and on your Desktop. Aura even understands whether you pressed **Copy (`Ctrl+C`)** or **Cut (`Ctrl+X`)**.
-- **Paste & drag-and-drop right inside Aura** — Press `Ctrl+V` anywhere inside Aura or drag files and folders straight onto the window.
-- **One-click Drive Strip** — See all your connected SSDs, hard drives, and USB drives with how much free space is left. Click any drive to pick it as your destination instantly.
-- **Queue multiple jobs** — Already copying one folder? Start another and Aura queues it neatly behind the first — reorder or remove waiting jobs with a click.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Smart Skipping & Conflict Clarity
+- **Atlas Smart Skip** — Remembers files Aura has already verified and skips exact duplicates already sitting inside your destination folder — **even if they have a different name**.
+- **Skip Unchanged Files** — Updating a backup folder? Files that already match in size and date are skipped in an instant.
+- **Side-by-Side Conflict Prompts** — Clearly compares both files (size, date, and location) so you can **Overwrite**, keep **If Newer**, **Rename**, **Skip**, or **Cancel** — with **Apply to all**.
+- **Built-in Duplicate Finder** — Scan any folder to find identical files wasting storage (even renamed copies), see which original to keep, and safely send extras to the **Windows Recycle Bin**.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 Ready for Real-World Interruptions
+- **Free-Space Check First** — Warns you *before* copying if your destination drive doesn't have enough room.
+- **True Pause & Resume** — Pause anytime (your speed, timer, and time remaining pause cleanly with it) and resume later — even after closing Aura or restarting your PC. Huge files resume right from where they stopped instead of starting over from 0%.
+- **Auto-Retry for Shaky Drives** — Automatically retries briefly disconnected USB drives, busy files, or shaky network folders instead of giving up right away.
+- **Automatic Junk Filters** — Keeps clutter like temporary files out of your backups, with editable filter rules.
+- **Clean Automatic Tidy-Up** — Removes leftover temporary files automatically when you close the app while keeping anything needed for unfinished transfers.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Fits Right Into Windows
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🖱️ Effortless Daily Controls
+- **Right-Click Menu** — **Copy with Aura 4**, **Move with Aura 4**, and **Paste with Aura 4** on files, folders, inside folders, and on your Desktop.
+- **Knows Copy vs. Cut** — Automatically detects whether you pressed **Copy (`Ctrl+C`)** or **Cut (`Ctrl+X`)** and does the right action.
+- **In-App `Ctrl+V` & Drag-and-Drop** — Paste files straight into Aura or drop files and folders anywhere onto the window.
+- **Live Drives Strip** — See every connected SSD, hard drive, and USB drive with free-space bars — click once to pick your destination.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Power Features Made Simple
+- **Multi-Job Queue** — Start another transfer while one is already running; reorder or remove waiting jobs with a single click.
 - **Saved Presets** — Save your favorite recurring transfers (like *Camera Card → Backup Drive*) and load them anytime in one click.
-- **Actions when finished** — Have Aura **Play a Sound**, **Open the Folder**, **Safely Eject your USB drive**, **Put your PC to Sleep**, or **Shut Down** automatically *(with a 30-second cancel window so nothing catches you off guard)*.
-- **Lives quietly in the system tray** — Optionally minimize big transfers to the tray and get a Windows notification the moment your files are done.
+- **Actions When Finished** — **Play Sound**, **Open Folder**, **Safe Eject USB**, **Put PC to Sleep**, or **Shut Down** *(with a 30-second cancel window)*.
+- **Quiet System Tray & Notifications** — Minimize long backups to the tray and get notified the moment everything finishes.
 
-### ✨ Clean, Modern & Easy to Use
-- **Light & Dark Mode** — A calm, clutter-free, rounded design with soft visual status indicators and a smooth live speed chart so you always know how your transfer is going at a glance.
-- **Clean custom popups** — No jarring old Windows dialogs — every alert, confirmation, conflict prompt, and update message matches Aura's clean look.
-- **History & Reports** — Review every past transfer with date, mode, size, and status. Export detailed **CSV** or **JSON** reports with one click, clear history whenever you want (with a safety confirmation), and resume any interrupted job directly from History.
-- **Built-in Update Checker** — Check for new releases right from Settings and view release dates and notes before downloading.
-- **One-click Reset Defaults** — Experiment freely with settings and reset back to safe recommended defaults anytime without losing your history, Atlas records, or saved presets.
+</td>
+</tr>
+</table>
+
+---
+
+## Designed to Feel Calm & Clear
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+#### 🎨 Light & Dark Themes
+Switch effortlessly between a bright, airy Light mode and a balanced Dark mode — crafted with clean rounded cards, soft status accents, and zero visual clutter.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+#### 📈 Live Speed & History
+Watch smooth real-time transfer speed, estimated time remaining, and every file's status live. Review past jobs anytime and export clean **CSV** or **JSON** reports.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+#### 🔍 Standalone Verify Tab
+Check any downloaded file's fingerprint, create a safety checklist for an entire backup folder, or drag a checklist straight onto Aura to catch missing or damaged files months later.
+
+</td>
+</tr>
+</table>
+
+> [!NOTE]
+> **Smart, Honest Guidance Built In** — Choosing ultra-fast **xxHash3** or extra-thorough **Read-Back** shows a quick, friendly explanation so anyone can pick the right option with confidence — and **Reset Defaults** brings everything back to safe settings in one click without touching your History, Atlas records, or Saved Presets.
 
 ---
 
@@ -100,18 +181,19 @@ The built-in Windows copier gets the job done for small files — until somethin
 | **Operating System** | Windows 10 (64-bit) | Windows 11 (64-bit) |
 | **Processor** | Dual-core 2.0 GHz | Quad-core or faster |
 | **Memory (RAM)** | 4 GB | 8 GB or more |
-| **Storage Space** | 150 MB free for the app | 500 MB+ (plus room for your files) |
-| **Screen Resolution** | 1024 × 720 | 1280 × 800 or higher |
-| **Account Type** | Standard Windows user *(no admin needed)* | Standard Windows user |
+| **Storage Space** | 150 MB free for the app | 500 MB+ *(plus room for your files)* |
+| **Display** | 1024 × 720 | 1280 × 800 or higher |
+| **Permissions** | Standard Windows user *(no admin needed)* | Standard Windows user |
 
-> **Tip for Windows 11 users:** After turning on the right-click menu in Settings, you'll find **Copy / Move / Paste with Aura 4** under **Show more options** (or by pressing `Shift + Right-Click`).
+> [!IMPORTANT]
+> **Windows 11 Tip:** After turning on the right-click menu in Settings, you will find **Copy / Move / Paste with Aura 4** under **Show more options** *(or by pressing `Shift + Right-Click`)*.
 
 ---
 
 ## Privacy First
 
-- **Everything stays on your PC.** Your settings, history, saved presets, and Atlas records are stored locally in your Windows user folder.
-- **No tracking, no ads, no accounts.** The only time Aura connects to the internet is when *you* click **Check Updates** in Settings.
+- **100% Local & Private** — Your settings, history, saved presets, and Atlas records never leave your PC.
+- **Zero Tracking · Zero Ads · No Accounts** — The only time Aura ever accesses the internet is when *you* click **Check Updates** in Settings.
 
 ---
 
@@ -119,9 +201,15 @@ The built-in Windows copier gets the job done for small files — until somethin
 
 ### Ready to upgrade how you move files?
 
-**[Download the Latest Release](https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases)**
+<br />
 
-**Aura File Transfer Manager** — Fast, safe, and effortless file transfers.  
-Created by **[Nothing-Just-a-Code](https://github.com/Nothing-Just-a-Code)**
+<a href="https://github.com/Nothing-Just-a-Code/Aura-File-Transfer-Manager/releases">
+  <img src="https://img.shields.io/badge/Get%20Aura%20File%20Transfer%20Manager-6E2BF5?style=for-the-badge&logo=windows&logoColor=white" height="40" alt="Get Aura File Transfer Manager" />
+</a>
+
+<br /><br />
+
+<sub>**Aura File Transfer Manager** — Move every file faster. Know every file arrived intact.</sub><br />
+<sub>Made with care by **[Nothing-Just-a-Code](https://github.com/Nothing-Just-a-Code)**</sub>
 
 </div>
