@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="80" height="80" alt="Aura File Transfer Manager" src="https://github.com/user-attachments/assets/95b2e590-e0a7-4b0c-b7a7-11e3a5b393b3" />
+<img width="88" height="88" alt="Aura File Transfer Manager" src="assets/aura4-icon.png" />
 
 # Aura File Transfer Manager
 
