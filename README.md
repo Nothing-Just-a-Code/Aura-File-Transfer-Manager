@@ -27,7 +27,19 @@
 
 <br />
 
-**[Compare](#how-aura-compares)** &nbsp;·&nbsp; **[Features](#built-for-speed-safety--simplicity)** &nbsp;·&nbsp; **[Everyday Workflow](#fits-right-into-windows)** &nbsp;·&nbsp; **[Requirements](#system-requirements)** &nbsp;·&nbsp; **[Privacy](#privacy-first)**
+**[Preview](#preview)** &nbsp;·&nbsp; **[Compare](#how-aura-compares)** &nbsp;·&nbsp; **[Features](#built-for-speed-safety--simplicity)** &nbsp;·&nbsp; **[Everyday Workflow](#fits-right-into-windows)** &nbsp;·&nbsp; **[Requirements](#system-requirements)** &nbsp;·&nbsp; **[Privacy](#privacy-first)**
+
+</div>
+
+---
+
+## Preview
+
+<div align="center">
+
+<img src="assets/aura4-preview.png" alt="Aura File Transfer Manager 4 — Transfer Screen" width="100%" />
+
+<sub>*Aura File Transfer Manager 4 — clean Light mode with live drive cards, Direct I/O, BLAKE3 verification, and one-click controls.*</sub>
 
 </div>
 
