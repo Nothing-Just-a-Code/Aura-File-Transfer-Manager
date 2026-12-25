@@ -23,8 +23,6 @@
 
 <br /><br />
 
-<img width="4000" height="2180" alt="Aura File Transfer Manager Banner" src="https://github.com/user-attachments/assets/246afcad-009e-436d-91a1-a78adbbbc771" />
-
 <br />
 
 **[Preview](#preview)** &nbsp;·&nbsp; **[Compare](#how-aura-compares)** &nbsp;·&nbsp; **[Features](#built-for-speed-safety--simplicity)** &nbsp;·&nbsp; **[Everyday Workflow](#fits-right-into-windows)** &nbsp;·&nbsp; **[Requirements](#system-requirements)** &nbsp;·&nbsp; **[Privacy](#privacy-first)**
